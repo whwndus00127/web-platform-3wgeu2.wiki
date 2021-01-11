@@ -19,6 +19,21 @@
    적용예시 :
    <pre><code>.classname { color: red; background-color: yellow; }</code></pre>
 
+<details>
+<summary>접기/펼치기 버튼</summary>
+<div markdown="1">
+
+ |선택자 종류|선택자 형태|선택자 예|설명|
+|------|---|---|---|
+|전체선택자|*|*|HTML 페이지 내부의 모든 태그 선택
+|태그선택자|태그|h1|특정 태그를 선택
+|ID선택자|#아이디|#abcd|아이디속성을 가지고 있는 태그를 선택
+|ID선택자|#아이디|#abcd|아이디속성을 가지고 있는 태그를 선택
+|ID선택자|#아이디|#abcd|아이디속성을 가지고 있는 태그를 선택	
+
+</div>
+</details>
+
  ## 선택자 우선순위
 
  * ID > CLASS > 태그
