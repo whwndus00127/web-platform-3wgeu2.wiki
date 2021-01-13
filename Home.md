@@ -65,7 +65,30 @@
  * 지역변수 -- 함수 안에서 var 키워드로 선언, 선언된 함수 내에서 사용
  * 전역변수 -- 함수 밖에서 선언되거나 함수 내에서 var 키워드 없이 선언 (프로그램 전역에서 사용가능)
 
+ ## 변수 선언 방식
 
+ * var - 변수를 재선언 및 재할당을 할 수 있다. [사용 권장 안함]
+ * let - 변수를 재할당만 할 수 있다. [특정 상황에서 사용]
+ * const - 변수를 재선언 하거나 재할당 할 수 없다.
+
+ ## 변수 선언 시 주의사항
+
+ * 실제로 의미하는 것과 비슷한 변수 이름을 설정하는 것이 좋다.
+ * 변수 종류에 차이점이 있으므로 신중히 선언한다.
+ * 가급적 소문자로 시작하여 대문자를 하나씩 넣어주는 것이 바람직하다. ex)myTable
+
+ ## Javascript에서 html의 태그를 생성하는 방법
+
+ <pre><code>const result = document.createElement('p');  result.innerHTML="Hello!";  document.body.appendChild(result);</code></pre>
+ * const i = document.createElement('tag'); - 변수를 선언하고 생성할 태그를 입력
+ * i.innerHTML="Hello!"; - 태그에 들어갈 값 대입
+ * document.body.appendChild(i); - 값이 들어간 태그를 어디에 붙일지 결정
+
+ ## 랜덤 함수
+
+ <pre><code>Math.floor(Math.random()*100)+1;</code></pre>
+ * 1 ~ 100개의 랜덤 숫자 입력
+ * *100은 0에서 99까지의 100개가 출력되는 의미이므로 마지막에 1을 더해준다.
 
 
 
