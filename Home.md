@@ -144,4 +144,20 @@ random_Item(1, 40000000);
 
  * 스크롤이 맨 하단으로 이동된다.
 
+## innerHTML / textContent
+
+|프로퍼티|textContent|innerText|innerHTML|
+|----|----|----|----|
+|값|raw text|rendered text|HTML parsed text
+|성능|좋음|보통|나쁨
+|보안|-|-|취약
+
+* textContent는 해당 요소 내부의 원시 텍스트이다. 다른 프로퍼티에 비해 파싱이 빠름.
+
+* innerText는 원시 텍스트가 최종적으로 렌더링 된 모습이 됨.
+
+* innerHTML은 상대적으로 파싱이 느림. XSS공격에 취약한 사례로 언급되므로 가급적 사용 X
+
+
+
 
