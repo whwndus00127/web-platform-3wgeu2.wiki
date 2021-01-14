@@ -77,6 +77,29 @@
  * 변수 종류에 차이점이 있으므로 신중히 선언한다.
  * 가급적 소문자로 시작하여 대문자를 하나씩 넣어주는 것이 바람직하다. ex)myTable
 
+## 문자열과 배열 함수
+
+<details>
+<summary>접기/펼치기 버튼</summary>
+<div markdown="1">
+
+ |문자열 / 배열|함수 이름|설명|
+|----|----|--------|
+|문자열|string.indexOf("찾을문자");|문자열의 왼쪽부터 시작하여 찾을 문자와 일치하는 최초의 문자를 반환
+|문자열|string.replace("찾을문자", "치환할문자");|특정 문자열을 찾아서 치환
+|문자열|string.substring(시작n, 종료n);|시작지점과 종료지점을 정하여 문자열을 반환
+|문자열|string.split("자를구간");|문자열을 자르고 앞 뒤의 문자열을 배열로 반환
+|문자열|toLowerCase(), toUpperCase()|문자열을 소문자로 바꾸거나 대문자로 반환
+|문자열|string.concat("합칠문자");|문자열을 특정 문자열과 합침
+|문자열|string.trim();|문자열 양쪽 끝에 공백을 제거함
+|문자열|string.length;|문자열의 전체 길이에 대한 속성 값을 반환
+|배열|array[].toString();|배열을 문자열로 변경
+|배열|array[].push('1','2');|배열에 새로운 요소를 추가함
+|배열|array[].pop();|배열의 요소를 제거함
+|배열|array[].unshift(); / shift();|배열의 요소를 앞에서 부터 추가 / 제거
+</div>
+</details>
+
  ## Javascript에서 html의 태그를 생성하는 방법
 
  <pre><code>const result = document.createElement('p');  
