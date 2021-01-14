@@ -79,7 +79,9 @@
 
  ## Javascript에서 html의 태그를 생성하는 방법
 
- <pre><code>const result = document.createElement('p');  result.innerHTML="Hello!";  document.body.appendChild(result);</code></pre>
+ <pre><code>const result = document.createElement('p');  
+result.innerHTML="Hello!";  
+document.body.appendChild(result);</code></pre>
  * const i = document.createElement('tag'); - 변수를 선언하고 생성할 태그를 입력
  * i.innerHTML="Hello!"; - 태그에 들어갈 값 대입
  * document.body.appendChild(i); - 값이 들어간 태그를 어디에 붙일지 결정
@@ -89,6 +91,18 @@
  <pre><code>Math.floor(Math.random()*100)+1;</code></pre>
  * 1 ~ 100개의 랜덤 숫자 입력
  * *100은 0에서 99까지의 100개가 출력되는 의미이므로 마지막에 1을 더해준다.
+
+ ## 함수의 매개변수 지정 및 전달
+
+ <pre><code>function random_Item(space, range) {
+    item[space] = Math.floor(Math.random()*range);
+}
+
+random_Item(1, 40000000);
+
+결과 : item[1] = Math.floor(Math.random()*40000000);</code></pre>
+ 
+ * 매개변수를 지정하여 함수를 생성하면 복잡한 수식 없이 데이터를 삽입하여 간단히 만들 수 있다.
 
 
 
