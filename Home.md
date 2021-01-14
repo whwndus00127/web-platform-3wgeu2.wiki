@@ -131,5 +131,17 @@ random_Item(1, 40000000);
  
  * 매개변수를 지정하여 함수를 생성하면 복잡한 수식 없이 데이터를 삽입하여 간단히 만들 수 있다.
 
+## 일정 시간마다 코드를 반복하는 방법
+
+ <pre><code>setInterval(function() {
+반복할 코드;}, 1000 = 1s);</code></pre>
+ 
+ * setInterval 함수를 이용하면 원하는 코드를 일정 시간마다 반복할 수 있다.
+
+## 스크롤을 자동으로 가장 하단에 내리는 방법
+
+<pre><code>document.body.scrollTop = document.body.scrollHeight;</code></pre>
+
+ * 스크롤이 맨 하단으로 이동된다.
 
 
