@@ -138,6 +138,12 @@ random_Item(1, 40000000);
  
  * setInterval 함수를 이용하면 원하는 코드를 일정 시간마다 반복할 수 있다.
 
+## setInterval 코드를 중지하는 방법
+
+ <pre><code>clearInterval(setInterval 변수);</code></pre>
+ 
+ * clearInterval를 사용하면 반복중이던 행동을 중지할 수 있다.
+
 ## 스크롤을 자동으로 가장 하단에 내리는 방법
 
 <pre><code>document.body.scrollTop = document.body.scrollHeight;</code></pre>
