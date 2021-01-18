@@ -187,9 +187,22 @@ Object.values(obj); // 값이 담긴 배열을 반환
 Object.entries(obj); // key value 동시 반환</code></pre>
 
 
+## getElementById / querySelector
+
+ <pre><code>var i = document.getElementById("id");
+var i = document.querySelector("#id .class");</code></pre>
+
+ * getElementById : 처리속도는 빠름. 단, 선택자를 id밖에 사용할 수 없음 (범용성 X)
+ 
+ * querySelector : 처리속도는 비교적 느리지만 선택자를 다양하게 사용할 수 있음
+
+ * 처리 속도의 차이는 약 1.2배정도 차이 (결국 둘 다 빨라서 체감 x)
 
 
+## filter() 메소드
 
+<pre><code>const result = words.filter(word => word.length > 6);
+console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하는 배열을 반환</code></pre>
 
 
 
