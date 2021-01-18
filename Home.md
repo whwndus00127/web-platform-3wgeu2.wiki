@@ -180,6 +180,15 @@ person.name // 조주연
 person.Tel // 010-4779-5783</code></pre>
 
 
+## 객체에 접근하는 방법
+
+ <pre><code>Object.keys(obj); // 키가 담긴 배열을 반환
+Object.values(obj); // 값이 담긴 배열을 반환
+Object.entries(obj); // key value 동시 반환</code></pre>
+
+
+
+
 
 
 
