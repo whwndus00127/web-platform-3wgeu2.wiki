@@ -221,6 +221,13 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 * 페이지가 전부 로드되어야 스크립트를 실행할 수 있도록 하는 기능
 
 
+## includes 
+
+<pre><code>return key.name.toString().includes(value)</code></pre>
+
+* key 객체의 name 키에서 value 값을 포함하는 것을 반환
+
+
 
 
 
