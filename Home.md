@@ -205,4 +205,16 @@ var i = document.querySelector("#id .class");</code></pre>
 console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하는 배열을 반환</code></pre>
 
 
+## Javascript에서 모든 자손 태그 삭제
+
+<pre><code>while (parents.hasChildNodes())
+        {
+            parents.removeChild(parents.firstChild);
+        }</code></pre>
+
+* 부모 태그(parents)가 가진 자손 태그를 전부 삭제함
+
+
+
+
 
