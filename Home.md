@@ -221,6 +221,13 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 * 페이지가 전부 로드되어야 스크립트를 실행할 수 있도록 하는 기능
 
 
+## toString()
+
+<pre><code>key.telNum.toString()</code></pre>
+
+* key 객체의 telNum 키를 문자로 변환 
+
+
 ## includes 
 
 <pre><code>return key.name.toString().includes(value)</code></pre>
