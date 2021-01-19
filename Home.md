@@ -214,6 +214,12 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 
 * 부모 태그(parents)가 가진 자손 태그를 전부 삭제함
 
+## window.onload
+
+<pre><code>window.onload = function() { 실행할 함수 }</code></pre>
+
+* 페이지가 전부 로드되어야 스크립트를 실행할 수 있도록 하는 기능
+
 
 
 
