@@ -232,7 +232,13 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 
 <pre><code>return key.name.toString().includes(value)</code></pre>
 
-* key 객체의 name 키에서 value 값을 포함하는 것을 반환
+* key 객체의 name 키에서 value 값을 포함하면 true 아니면 false 반환
+
+## 객체 복사
+
+<pre><code>const copiedKey = Object.assign({}, key);</code></pre>
+
+* key 객체의 모든 키, 요소를 copiedKey에 복제한다
 
 
 
