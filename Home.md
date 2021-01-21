@@ -247,6 +247,31 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 
 * copiedKey 객체의 데이터를 rank, company로 한정하여 result로 새로운 배열을 반환
 
+## 비교 연산자 '==' '===' 의 차이
+
+* ==는 유형이 달라도 값이 똑같다면 'true'를 반환해준다.
+* ===는 값이 같아도 유형이 다르다면 'false'를 반환해준다.
+
+## 논리연산자 && / || / !
+
+* &&(AND)연산자 : 모든 항이 'true' 이어야 'true'를 반환, 하나라도 'false'면 'false'반환
+
+* ||(OR)연산자 : 하나의 항이라도 'true'면 'true'를 반환, 모두 'false'면 'false'를 반환
+
+* !(NOT)연산자 : 반환값이 'true'라면 'false'를 반환, 반대로 반환값이 'false'면 'true'를 반환
+
+## find 메소드
+
+<pre><code>const arrA = [5, 12, 4, 6, 3, 33];
+
+const found = arrA.find(element => element > 10);
+
+console.log(found); // 12</code></pre>
+
+* find 메소드는 주어진 판별 함수를 만족하는 첫번째 요소의 값을 반환, 그런 요소가 없다면 undefined를 반환.
+
+
+
 
 
 
