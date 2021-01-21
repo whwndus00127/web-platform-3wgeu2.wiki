@@ -241,6 +241,12 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 * key 객체의 모든 키, 요소를 copiedKey에 복제한다
 
 
+## 객체의 일부 데이터를 출력하는 방법 [map]
+
+<pre><code>var result = copiedKey.map (obj => {return {rank : obj.rank, company : obj.company}})</code></pre>
+
+* copiedKey 객체의 데이터를 rank, company로 한정하여 result로 새로운 배열을 반환
+
 
 
 
