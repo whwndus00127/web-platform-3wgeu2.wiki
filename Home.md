@@ -270,6 +270,26 @@ console.log(found); // 12</code></pre>
 
 * find 메소드는 주어진 판별 함수를 만족하는 첫번째 요소의 값을 반환, 그런 요소가 없다면 undefined를 반환.
 
+## typeof()
+
+<pre><code>typeof(checkArr[0])</code></pre>
+
+* 변수가 문자열인지 숫자인지 판별해주는 연산자
+* checkArr 배열의 0번째 있는 요소의 타입을 확인, 문자열이면 string, 숫자면 number 반환
+
+
+## 객체의 특정 데이터를 제외하고 생성하는 방법
+
+<pre><code> var result = copykey.map(obj => {
+       for(k in obj){
+         if(k.includes('pq_')){
+           delete obj[k]
+          }
+        }
+      return obj
+      })</code></pre>
+
+* map 메소드를 사용하여 'pq_' 문자가 들어간 데이터는 모두 제거하고 생성한다.
 
 
 
