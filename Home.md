@@ -292,11 +292,15 @@ console.log(found); // 12</code></pre>
 * map 메소드를 사용하여 'pq_' 문자가 들어간 데이터는 모두 제거하고 생성한다.
 
 
-## 키보드의 키 입력을 방지하는 방법
+## 키보드의 키 입력을 방지하는 방법 (event.keyCode)
 
-<pre><code></code></pre>
+<pre><code>function search(event) {
+        var x = event.keyCode;
+        if( (x > 8 && x < 48) || ( x > 90 && x < 146) ) {
+            return;
+        }</code></pre>
 
-* map 메소드를 사용하여 'pq_' 문자가 들어간 데이터는 모두 제거하고 생성한다.
+* 키 마다 정해진 코드를 통해 조건에 맞는 키값이 입력될 경우 함수를 재시작한다.
 
 
 
