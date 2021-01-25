@@ -2,6 +2,9 @@
  학습하면서 새로 알아가게 된 것들, 복습이 필요한 내용들을 정리하였습니다.
 <hr>
 
+<details>
+<summary>CSS</summary>
+
  ## 선택자 (selector)
 
  * 선택자 ID
@@ -20,7 +23,7 @@
    <pre><code>.classname { color: red; background-color: yellow; }</code></pre>
 
 <details>
-<summary>접기/펼치기 버튼</summary>
+<summary>선택자 목록</summary>
 <div markdown="1">
 
  |선택자 종류|선택자 형태|선택자 예|설명|
@@ -47,6 +50,12 @@
 
 </div>
 </details>
+</details>
+
+
+
+<details>
+<summary>Javascript</summary>
 
  ## 선택자 우선순위
 
@@ -301,6 +310,8 @@ console.log(found); // 12</code></pre>
         }</code></pre>
 
 * 키 마다 정해진 코드를 통해 조건에 맞는 키값이 입력될 경우 함수를 재시작한다.
+
+</details>
 
 
 
