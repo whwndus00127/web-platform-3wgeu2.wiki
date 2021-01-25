@@ -4,6 +4,7 @@
 
 <details>
 <summary>CSS</summary>
+<hr>
 
  ## 선택자 (selector)
 
@@ -56,8 +57,10 @@
  * ID > CLASS > 태그
 
 </details>
+
 <details>
 <summary>Javascript</summary>
+<hr>
 
 <details>
 <summary>Javascript 변수</summary>
