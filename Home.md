@@ -50,16 +50,17 @@
 
 </div>
 </details>
-</details>
-
-
-
-<details>
-<summary>Javascript</summary>
 
  ## 선택자 우선순위
 
  * ID > CLASS > 태그
+
+</details>
+<details>
+<summary>Javascript</summary>
+
+<details>
+<summary>Javascript 변수</summary>
 
  ## Javascript 식별자 적합 / 부적합
 
@@ -85,6 +86,11 @@
  * 실제로 의미하는 것과 비슷한 변수 이름을 설정하는 것이 좋다.
  * 변수 종류에 차이점이 있으므로 신중히 선언한다.
  * 가급적 소문자로 시작하여 대문자를 하나씩 넣어주는 것이 바람직하다. ex)myTable
+
+</details>
+
+<details>
+<summary>Javascript 함수</summary>
 
 ## 문자열과 배열 함수
 
@@ -153,25 +159,16 @@ random_Item(1, 40000000);
  
  * clearInterval를 사용하면 반복중이던 행동을 중지할 수 있다.
 
-## 스크롤을 자동으로 가장 하단에 내리는 방법
+## window.onload
 
-<pre><code>document.body.scrollTop = document.body.scrollHeight;</code></pre>
+<pre><code>window.onload = function() { 실행할 함수 }</code></pre>
 
- * 스크롤이 맨 하단으로 이동된다.
+* 페이지가 전부 로드되어야 스크립트를 실행할 수 있도록 하는 기능
 
-## innerHTML / textContent
+</details>
 
-|프로퍼티|textContent|innerText|innerHTML|
-|----|----|----|----|
-|값|raw text|rendered text|HTML parsed text
-|성능|좋음|보통|나쁨
-|보안|-|-|취약
-
-* textContent는 해당 요소 내부의 원시 텍스트이다. 다른 프로퍼티에 비해 파싱이 빠름.
-
-* innerText는 원시 텍스트가 최종적으로 렌더링 된 모습이 됨.
-
-* innerHTML은 상대적으로 파싱이 느림. XSS공격에 취약한 사례로 언급되므로 가급적 사용 X
+<details>
+<summary>Javascript 객체</summary>
 
 ## 객체의 개념 및 사용 예
 
@@ -195,54 +192,6 @@ person.Tel // 010-4779-5783</code></pre>
 Object.values(obj); // 값이 담긴 배열을 반환
 Object.entries(obj); // key value 동시 반환</code></pre>
 
-
-## getElementById / querySelector
-
- <pre><code>var i = document.getElementById("id");
-var i = document.querySelector("#id .class");</code></pre>
-
- * getElementById : 처리속도는 빠름. 단, 선택자를 id밖에 사용할 수 없음 (범용성 X)
- 
- * querySelector : 처리속도는 비교적 느리지만 선택자를 다양하게 사용할 수 있음
-
- * 처리 속도의 차이는 약 1.2배정도 차이 (결국 둘 다 빨라서 체감 x)
-
-
-## filter() 메소드
-
-<pre><code>const result = words.filter(word => word.length > 6);
-console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하는 배열을 반환</code></pre>
-
-
-## Javascript에서 모든 자손 태그 삭제
-
-<pre><code>while (parents.hasChildNodes())
-        {
-            parents.removeChild(parents.firstChild);
-        }</code></pre>
-
-* 부모 태그(parents)가 가진 자손 태그를 전부 삭제함
-
-## window.onload
-
-<pre><code>window.onload = function() { 실행할 함수 }</code></pre>
-
-* 페이지가 전부 로드되어야 스크립트를 실행할 수 있도록 하는 기능
-
-
-## toString()
-
-<pre><code>key.telNum.toString()</code></pre>
-
-* key 객체의 telNum 키를 문자로 변환 
-
-
-## includes 
-
-<pre><code>return key.name.toString().includes(value)</code></pre>
-
-* key 객체의 name 키에서 value 값을 포함하면 true 아니면 false 반환
-
 ## 객체 복사
 
 <pre><code>const copiedKey = Object.assign({}, key);</code></pre>
@@ -255,37 +204,6 @@ console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하
 <pre><code>var result = copiedKey.map (obj => {return {rank : obj.rank, company : obj.company}})</code></pre>
 
 * copiedKey 객체의 데이터를 rank, company로 한정하여 result로 새로운 배열을 반환
-
-## 비교 연산자 '==' '===' 의 차이
-
-* ==는 유형이 달라도 값이 똑같다면 'true'를 반환해준다.
-* ===는 값이 같아도 유형이 다르다면 'false'를 반환해준다.
-
-## 논리연산자 && / || / !
-
-* &&(AND)연산자 : 모든 항이 'true' 이어야 'true'를 반환, 하나라도 'false'면 'false'반환
-
-* ||(OR)연산자 : 하나의 항이라도 'true'면 'true'를 반환, 모두 'false'면 'false'를 반환
-
-* !(NOT)연산자 : 반환값이 'true'라면 'false'를 반환, 반대로 반환값이 'false'면 'true'를 반환
-
-## find 메소드
-
-<pre><code>const arrA = [5, 12, 4, 6, 3, 33];
-
-const found = arrA.find(element => element > 10);
-
-console.log(found); // 12</code></pre>
-
-* find 메소드는 주어진 판별 함수를 만족하는 첫번째 요소의 값을 반환, 그런 요소가 없다면 undefined를 반환.
-
-## typeof()
-
-<pre><code>typeof(checkArr[0])</code></pre>
-
-* 변수가 문자열인지 숫자인지 판별해주는 연산자
-* checkArr 배열의 0번째 있는 요소의 타입을 확인, 문자열이면 string, 숫자면 number 반환
-
 
 ## 객체의 특정 데이터를 제외하고 생성하는 방법
 
@@ -300,6 +218,113 @@ console.log(found); // 12</code></pre>
 
 * map 메소드를 사용하여 'pq_' 문자가 들어간 데이터는 모두 제거하고 생성한다.
 
+</details>
+
+<details>
+<summary>Javascript 메소드</summary>
+
+
+## filter() 메소드
+
+<pre><code>const result = words.filter(word => word.length > 6);
+console.log(result); // word 배열 중 텍스트의 길이가 6개를 초과하는 배열을 반환</code></pre>
+
+
+## toString()
+
+<pre><code>key.telNum.toString()</code></pre>
+
+* key 객체의 telNum 키를 문자로 변환 
+
+
+## includes()
+
+<pre><code>return key.name.toString().includes(value)</code></pre>
+
+* key 객체의 name 키에서 value 값을 포함하면 true 아니면 false 반환
+
+
+## find 메소드
+
+<pre><code>const arrA = [5, 12, 4, 6, 3, 33];
+
+const found = arrA.find(element => element > 10);
+
+console.log(found); // 12</code></pre>
+
+* find 메소드는 주어진 판별 함수를 만족하는 첫번째 요소의 값을 반환, 그런 요소가 없다면 undefined를 반환.
+
+</details>
+
+<details>
+<summary>Javascript 연산자</summary>
+
+
+## 비교 연산자 '==' '===' 의 차이
+
+* ==는 유형이 달라도 값이 똑같다면 'true'를 반환해준다.
+* ===는 값이 같아도 유형이 다르다면 'false'를 반환해준다.
+
+## 논리연산자 && / || / !
+
+* &&(AND)연산자 : 모든 항이 'true' 이어야 'true'를 반환, 하나라도 'false'면 'false'반환
+
+* ||(OR)연산자 : 하나의 항이라도 'true'면 'true'를 반환, 모두 'false'면 'false'를 반환
+
+* !(NOT)연산자 : 반환값이 'true'라면 'false'를 반환, 반대로 반환값이 'false'면 'true'를 반환
+
+## typeof()
+
+<pre><code>typeof(checkArr[0])</code></pre>
+
+* 변수가 문자열인지 숫자인지 판별해주는 연산자
+* checkArr 배열의 0번째 있는 요소의 타입을 확인, 문자열이면 string, 숫자면 number 반환
+
+</details>
+
+<details>
+<summary>알아두면 좋은 것들</summary>
+
+## 스크롤을 자동으로 가장 하단에 내리는 방법
+
+<pre><code>document.body.scrollTop = document.body.scrollHeight;</code></pre>
+
+ * 스크롤이 맨 하단으로 이동된다.
+
+## innerHTML / textContent
+
+|프로퍼티|textContent|innerText|innerHTML|
+|----|----|----|----|
+|값|raw text|rendered text|HTML parsed text
+|성능|좋음|보통|나쁨
+|보안|-|-|취약
+
+* textContent는 해당 요소 내부의 원시 텍스트이다. 다른 프로퍼티에 비해 파싱이 빠름.
+
+* innerText는 원시 텍스트가 최종적으로 렌더링 된 모습이 됨.
+
+* innerHTML은 상대적으로 파싱이 느림. XSS공격에 취약한 사례로 언급되므로 가급적 사용 X
+
+
+## getElementById / querySelector
+
+ <pre><code>var i = document.getElementById("id");
+var i = document.querySelector("#id .class");</code></pre>
+
+ * getElementById : 처리속도는 빠름. 단, 선택자를 id밖에 사용할 수 없음 (범용성 X)
+ 
+ * querySelector : 처리속도는 비교적 느리지만 선택자를 다양하게 사용할 수 있음
+
+ * 처리 속도의 차이는 약 1.2배정도 차이 (결국 둘 다 빨라서 체감 x)
+
+## Javascript에서 모든 자손 태그 삭제
+
+<pre><code>while (parents.hasChildNodes())
+        {
+            parents.removeChild(parents.firstChild);
+        }</code></pre>
+
+* 부모 태그(parents)가 가진 자손 태그를 전부 삭제함
 
 ## 키보드의 키 입력을 방지하는 방법 (event.keyCode)
 
@@ -310,6 +335,8 @@ console.log(found); // 12</code></pre>
         }</code></pre>
 
 * 키 마다 정해진 코드를 통해 조건에 맞는 키값이 입력될 경우 함수를 재시작한다.
+
+</details>
 
 </details>
 
