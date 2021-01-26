@@ -345,6 +345,20 @@ var i = document.querySelector("#id .class");</code></pre>
 
 * null : 변수가 존재하고 자료형도 정해져 있지만 값이 null로 할당된 상태
 
+## 객체와 변수의 비교 차이점
+
+<pre><code>var a = {name : 1};
+var b = {name : 1};
+console.log(a == b) // false</code></pre>
+
+<pre><code>var c = 1;
+var d = 1;
+console.log(c == d) // true</code></pre>
+
+* 객체는 값이 같아도 할당된 메모리의 위치로 true / false 판정
+
+* 변수는 값의 차이로 true / false 판정
+
 </details>
 
 </details>
