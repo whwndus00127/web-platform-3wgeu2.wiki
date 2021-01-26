@@ -339,6 +339,12 @@ var i = document.querySelector("#id .class");</code></pre>
 
 * 키 마다 정해진 코드를 통해 조건에 맞는 키값이 입력될 경우 함수를 재시작한다.
 
+## undefined / null ?
+
+* undefined : 변수는 존재하지만 값이 할당되지 않았고 자료형도 정해지지 않은 상태
+
+* null : 변수가 존재하고 자료형도 정해져 있지만 값이 null로 할당된 상태
+
 </details>
 
 </details>
