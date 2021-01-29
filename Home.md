@@ -257,6 +257,18 @@ console.log(found); // 12</code></pre>
 
 * find 메소드는 주어진 판별 함수를 만족하는 첫번째 요소의 값을 반환, 그런 요소가 없다면 undefined를 반환.
 
+## sort 메소드
+
+<pre><code>result.sort(function(a,b) {
+  return a.rank > b.rank ? -1 : a.rank > b.rank ? 1 : 0; // 객체의 rank 열을 내림차순으로 정렬
+})</code></pre>
+
+<pre><code>result.sort(function(a,b) {
+  return a.rank < b.rank ? -1 : a.rank > b.rank ? 1 : 0; // 객체의 rank 열을 오름차순으로 정렬
+})</code></pre>
+
+* sort()메소드는 배열이나 객체를 내림 / 오름차순으로 정렬할 수 있음.
+
 </details>
 
 <details>
