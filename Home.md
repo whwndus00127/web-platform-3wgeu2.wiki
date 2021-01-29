@@ -371,6 +371,23 @@ console.log(c == d) // true</code></pre>
 
 * 변수는 값의 차이로 true / false 판정
 
+## 기본적인 버블정렬 코드
+
+<pre><code>var temp;
+    for(var i = 0; i < arr.length-1; i++) {
+      for(j = 0; j < arr.length - 1 - i; j++) {
+        if(arr[j] < arr[j + 1]) {
+          temp = arr[j];
+          arr[j] = arr[j+1];
+          arr[j+1] = temp;
+      } 
+    }
+  }</pre></code>
+
+* 앞의 데이터가 뒤의 데이터보다 작으면 앞의 데이터를 뒤의 데이터 다음에 배치한다. (내림차순)
+
+* 오름차순으로 정렬하기 위해서는 if 구문의 부등호를 '>'으로 바꿔준다.
+
 </details>
 
 </details>
