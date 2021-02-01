@@ -388,6 +388,14 @@ console.log(c == d) // true</code></pre>
 
 * 오름차순으로 정렬하기 위해서는 if 구문의 부등호를 '>'으로 바꿔준다.
 
+## target을 지정하여 클릭 이벤트리스너 구현
+
+<pre><code>document.querySelector('#parentsNode').addEventListener('click', function(e) {
+  if(e.target && e.target.nodeName == 'DIV') {
+    var click_Title = e.target.id;</pre></code>
+
+* 매개변수 e로 target을 사용하면 부모의 자식노드 각각의 이벤트를 지정할 수 있게된다.
+
 </details>
 
 </details>
